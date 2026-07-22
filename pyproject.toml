@@ -1,0 +1,8 @@
+[project]
+name = "corsa-g25-manifold"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["build123d==0.11.1", "psutil>=7,<8"]
+
+[tool.ruff]
+line-length = 88
